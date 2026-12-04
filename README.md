@@ -15,10 +15,15 @@ put the 2 exes there, and the 2018 & 2020 folders there (DO NOT PUT THEM INSIDE 
 and there u have the gumi bootstrapper and so with it you can larp playing gumi
 
 ██╗  ██╗ ██████╗ ███╗   ██╗███████╗██╗   ██╗
+
 ██║  ██║██╔═══██╗████╗  ██║██╔════╝╚██╗ ██╔╝
+
 ███████║██║   ██║██╔██╗ ██║█████╗   ╚████╔╝ 
+
 ██╔══██║██║   ██║██║╚██╗██║██╔══╝    ╚██╔╝  
+
 ██║  ██║╚██████╔╝██║ ╚████║███████╗   ██║   
+
 ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝   ╚═╝   
         @honeyqwxasxc on github
       Archiving & forking since 2026
