@@ -14,17 +14,8 @@ then create "Downloads" and "Versions" then inside Versions add "version-fc320b0
 put the 2 exes there, and the 2018 & 2020 folders there (DO NOT PUT THEM INSIDE OF THE PLAYERS FOLDER, JUST PUT THE BOTH FOLDERS THERE)
 and there u have the gumi bootstrapper and so with it you can larp playing gumi
 
-██╗  ██╗ ██████╗ ███╗   ██╗███████╗██╗   ██╗
-
-██║  ██║██╔═══██╗████╗  ██║██╔════╝╚██╗ ██╔╝
-
-███████║██║   ██║██╔██╗ ██║█████╗   ╚████╔╝ 
-
-██╔══██║██║   ██║██║╚██╗██║██╔══╝    ╚██╔╝  
-
-██║  ██║╚██████╔╝██║ ╚████║███████╗   ██║   
-
-╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝   ╚═╝   
+// 
         @honeyqwxasxc on github
       Archiving & forking since 2026
  #shitvals #revivals #virtualmachines #reviving
+//
