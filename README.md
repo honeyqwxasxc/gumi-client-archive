@@ -119,7 +119,7 @@ Yes
 ## Step 7 - This is how the Versions path should look now:
 
 \<p align="center">
-&#x20; \<img src="setupscreenshot.png" width="750" alt="Gumi Setup Screenshot">
+&#x20; \<img src="honey.png" width="750" alt="Gumi Setup Screenshot">
 \</p>
 
 ---
