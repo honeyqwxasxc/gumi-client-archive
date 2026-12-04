@@ -116,11 +116,11 @@ Your Gumi Bootstrapper directory should now be organized
 
 Yes
 
-## Step 7 - This is how the Versions path should look now:
+### Step 7 — This is how the Versions path should look now:
 
-\<p align="center">
-&#x20; \<img src="honey.png" width="750" alt="Gumi Setup Screenshot">
-\</p>
+<p align="center">
+  <img src="honey.png" width="750" alt="Gumi Setup Screenshot">
+</p>
 
 ---
 
@@ -132,8 +132,8 @@ Yes
 
 ---
 
-\<p align="center">
-&#x20; \<i>archiving stuff\</i>
-\</p>
+<p align="center">
+  <i>archiving stuff</i>
+</p>
 
-\#shitvals #revivals #virtualmachines #reviving
+#shitvals #revivals #virtualmachines #reviving
