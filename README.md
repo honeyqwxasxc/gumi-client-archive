@@ -1,12 +1,16 @@
 # Gumi Bootstrapper archive
 
-\<p align="center">   \<b>Archived piece of clients\</b>   \<br>   \<i>archiving gumi rn\</i> \</p>
+<p align="center">
+  <b>Archived piece of clients</b>
+  <br>
+  <i>archiving gumi rn</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-ARCHIVED-red?style=flat-square](https://img.shields.io/badge/STATUS-ARCHIVED-red?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-WINDOWS-blue?style=flat-square](https://img.shields.io/badge/PLATFORM-WINDOWS-blue?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/GUMI-green?style=flat-square](https://img.shields.io/badge/GUMI-green?style=flat-square)">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ARCHIVED-red?style=flat-square">
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/GUMI-green?style=flat-square">
+</p>
 
 ---
 
